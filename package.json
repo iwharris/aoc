@@ -47,7 +47,7 @@
         "@commander-js/extra-typings": "^15.1.0",
         "@iwharris/eslint-config": "^2.0.1",
         "@types/jest": "^30.0.0",
-        "@types/node": "^26.6.11",
+        "@types/node": "^26.6.12",
         "eslint": "^10.17.0",
         "husky": "^4.3.0",
         "jest": "^30.5.2",
