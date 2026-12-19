@@ -17,16 +17,12 @@
         "eslint:fix": "npm run eslint -- --fix .",
         "lint": "npm run -s prettier && npm run -s eslint",
         "lint:fix": "npm run -s prettier:fix && npm run -s eslint:fix",
+        "prepare": "husky",
         "prettier": "prettier --check {src,test}/**/*.[jt]s",
         "prettier:fix": "prettier --write {src,test}/**/*.[jt]s",
         "solve": "ts-node --logError src/index.ts solve",
         "test": "jest",
         "test:coverage": "jest --coverage"
-    },
-    "husky": {
-        "hooks": {
-            "pre-commit": "npm run -s lint"
-        }
     },
     "repository": {
         "type": "git",
