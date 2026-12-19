@@ -61,7 +61,7 @@
         "yarn": "^1.22.22"
     },
     "dependencies": {
-        "commander": "^9.4.1",
+        "commander": "^15.1.0",
         "glob": "^15.0.9"
     },
     "overrides": {
