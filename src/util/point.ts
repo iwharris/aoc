@@ -49,7 +49,10 @@ export class Point2D implements ArrayLike<number>, Iterable<number> {
         this.y = y;
     }
 
-    constructor(public x: number, public y: number) {
+    constructor(
+        public x: number,
+        public y: number
+    ) {
         this.x = x;
         this.y = y;
     }

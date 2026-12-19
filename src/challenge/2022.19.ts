@@ -678,7 +678,7 @@ type Blueprint = [
     number, // obsidian_bot cost (ore)
     number, // obsidian_bot cost (clay)
     number, // geode_bot cost (ore)
-    number // geode_bot cost (obsidian)
+    number, // geode_bot cost (obsidian)
 ];
 
 const parseBlueprints = (lines: Input): Blueprint[] => {

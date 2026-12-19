@@ -340,14 +340,7 @@ const W = 6;
 const NW = 7;
 
 type Direction =
-    | typeof N
-    | typeof NE
-    | typeof E
-    | typeof SE
-    | typeof S
-    | typeof SW
-    | typeof W
-    | typeof NW;
+    typeof N | typeof NE | typeof E | typeof SE | typeof S | typeof SW | typeof W | typeof NW;
 
 const TRANSLATIONS: readonly Vector2DTuple[] = [
     [0, -1],
