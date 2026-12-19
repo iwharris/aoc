@@ -1,6 +1,6 @@
 import { getName, normalizeId, parseId } from '../../src/util/helper';
 
-const withDescription = (description: string) => ({ description } as any);
+const withDescription = (description: string) => ({ description }) as any;
 
 describe('getName', () => {
     it.each(['Not Quite Lisp', 'Cathode-Ray Tube', 'Trebuchet?!'])(

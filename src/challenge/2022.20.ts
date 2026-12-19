@@ -90,7 +90,10 @@ class EncryptedFile {
     private nodePointers: LinkedListNode[] = [];
     public readonly length: number;
 
-    private constructor(list: number[], private decryptionKey: number) {
+    private constructor(
+        list: number[],
+        private decryptionKey: number
+    ) {
         this.length = list.length;
 
         let prev: Partial<LinkedListNode> | undefined = undefined;

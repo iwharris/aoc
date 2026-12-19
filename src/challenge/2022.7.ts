@@ -217,7 +217,10 @@ class FSDirectory implements FSNode {
         return this.cachedSize;
     }
 
-    constructor(public name: string, public readonly parent: FSDirectory | null = null) {}
+    constructor(
+        public name: string,
+        public readonly parent: FSDirectory | null = null
+    ) {}
 
     addChild(node: FSNode): FSNode {
         // Only add a child if it doesn't exist
@@ -246,5 +249,8 @@ class FSDirectory implements FSNode {
 
 class FSFile implements FSNode {
     type: FSNodeType = 'file';
-    constructor(public name: string, public size: number) {}
+    constructor(
+        public name: string,
+        public size: number
+    ) {}
 }

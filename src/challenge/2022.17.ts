@@ -367,7 +367,10 @@ class Tetris {
 
     private state: Uint8Array;
 
-    constructor(private MOVES: Move[], bufferLines: number) {
+    constructor(
+        private MOVES: Move[],
+        bufferLines: number
+    ) {
         this.state = new Uint8Array(bufferLines);
     }
 
